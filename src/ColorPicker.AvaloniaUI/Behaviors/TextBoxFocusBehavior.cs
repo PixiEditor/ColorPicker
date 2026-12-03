@@ -107,7 +107,7 @@ public class TextBoxFocusBehavior : Behavior<TextBox>
 
     private void AssociatedObjectPointerPressed(object sender, PointerPressedEventArgs e)
     {
-        if (!SelectOnMouseClick)
+        if (!SelectOnMouseClick || AssociatedObject == null)
             return;
 
         if (!AssociatedObject.IsKeyboardFocusWithin)
